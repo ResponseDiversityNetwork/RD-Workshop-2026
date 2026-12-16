@@ -1,6 +1,6 @@
 # Response Diversity Workshop 2026 website
 
-Static website for the workshop at Kräuterhotel Edelweiss, Mount Rigi, 8–10 December 2026.
+Retrospective website for the workshop held at Kräuterhotel Edelweiss, Mount Rigi, 8–10 December 2026.
 
 ## Live website
 
@@ -19,7 +19,7 @@ The empty `.nojekyll` file is intentional.
 - Participants: `participants.html`
 - Travel: `travel.html`
 - Venue: `venue.html`
-- Wednesday group-activity options: `rigi.html`
+- Wednesday group-activity impressions: `rigi.html`
 - Administrative information: `administrative.html`
 - Styles: `assets/css/style.css`
 - Images: `assets/images/`
@@ -32,4 +32,4 @@ Do not add the workshop organisation spreadsheet, participant registration detai
 
 ## Images
 
-Workshop photographs are credited in the footer as © Maura Ganz.
+Photographs are credited in the footer to Maura Ganz and contributing photographers. Individual credits for the new photos can be updated when confirmed.
